@@ -25,6 +25,12 @@ Qoder 的 Skill 安装位置：
 
 把本仓库克隆或复制到其中一个目录即可，仓库根目录就是 Skill 根目录（含 `SKILL.md`）。安装后执行 `/skills reload`，用 `/skills list` 确认，再以 `/photo-to-bilingual-reader` 调用。
 
+用户级一键安装：
+
+```bash
+git clone https://github.com/jddmhwwgny-netizen/photo-to-bilingual-reader.git ~/.qoder-cn/skills/photo-to-bilingual-reader
+```
+
 本次验证：把仓库复制到 `~/.qoder-cn/skills/photo-to-bilingual-reader/`，核对了 `SKILL.md` 的 `name` / 单行 `description`，并从该目录直接运行 `examples/run_example.sh`，构建与校验全部通过。
 
 ## 调用示例
@@ -52,7 +58,7 @@ Qoder 的 Skill 安装位置：
 ## 最短步骤：从示例照片到打开 HTML
 
 ```bash
-git clone <本仓库地址> photo-to-bilingual-reader
+git clone https://github.com/jddmhwwgny-netizen/photo-to-bilingual-reader.git photo-to-bilingual-reader
 cd photo-to-bilingual-reader
 ./examples/run_example.sh          # 导入两个示例单元 → 构建 → 校验
 open examples/out/U1-reader.html   # macOS；其他系统用浏览器打开该文件
