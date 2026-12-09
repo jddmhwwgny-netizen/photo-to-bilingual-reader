@@ -1,0 +1,158 @@
+{
+  "note": "Original sample content written for this repository. It imitates the layout of a textbook unit (passage pages + a word-list page) so the skill can be exercised end to end. It is not taken from any textbook.",
+  "units": {
+    "U1": {
+      "seed": 11,
+      "photos": "photos-unit1",
+      "pages": [
+        {
+          "page": 11,
+          "kind": "passage",
+          "unit": "U1",
+          "passageLabel": "Passage A",
+          "title": "The Night Repair Shop",
+          "blocks": [
+            {
+              "para": 1,
+              "text": "Every Thursday after the last bus leaves, a small workshop behind the station lights up. Hana Okabe, a former bicycle mechanic, unlocks the door for anyone who brings something broken: a wobbly chair, a second-hand radio that no longer plays, a jacket with a missing zip."
+            },
+            {
+              "para": 2,
+              "text": "Okabe never charges for the work. She asks only that visitors stay for an hour and pass on what they learn. Last winter a retired nurse taught two students how to rewire a lamp, and the students then fixed every lamp in their dormitory."
+            }
+          ]
+        },
+        {
+          "page": 12,
+          "kind": "passage",
+          "unit": "U1",
+          "passageLabel": "Passage A",
+          "title": "The Night Repair Shop",
+          "blocks": [
+            {
+              "para": 2,
+              "continue": true,
+              "text": "The queue outside the workshop now stretches past the ticket gate, and regulars say the wait is the best part of the evening."
+            },
+            {
+              "para": 3,
+              "text": "Researchers who study repair culture say the model works because it hands over responsibility to the visitor. Each visitor leaves with a working object and a short list of neighbours who can help next time."
+            }
+          ]
+        },
+        {
+          "page": 13,
+          "kind": "passage",
+          "unit": "U1",
+          "passageLabel": "Passage A",
+          "title": "The Night Repair Shop",
+          "photograph": false,
+          "blocks": [
+            {
+              "para": 4,
+              "text": "The city council noticed. It now pays the rent of the workshop and sends a technician twice a month to check the electrical tools."
+            },
+            {
+              "para": 5,
+              "text": "Okabe keeps a notebook of every repair. The pages record not only the object and the fault, but also the name of the person who fixed it."
+            }
+          ]
+        },
+        {
+          "page": 14,
+          "kind": "words",
+          "unit": "U1",
+          "partLabel": "One",
+          "sections": [
+            {
+              "name": "Words",
+              "entries": [
+                {"head": "charge", "ipa": "tʃɑːdʒ", "pos": "v.", "en": "to ask an amount of money for goods or a service", "zh": "收费"},
+                {"head": "dormitory", "ipa": "ˈdɔːmɪt(ə)ri", "pos": "n.", "en": "a building that provides sleeping quarters for students", "zh": "宿舍"},
+                {"head": "mechanic", "ipa": "məˈkænɪk", "pos": "n.", "en": "a person who repairs and maintains machines", "zh": "机修工"},
+                {"head": "neighbour", "ipa": "ˈneɪbə", "pos": "n.", "en": "a person who lives next to or near you", "zh": "邻居"},
+                {"head": "queue", "ipa": "kjuː", "pos": "n.", "en": "a line of people waiting for something", "zh": "队伍；队列"},
+                {"head": "retired", "ipa": "rɪˈtaɪəd", "pos": "adj.", "en": "having left one's job and stopped working", "zh": "退休的"},
+                {"head": "rewire", "level": "★", "ipa": "ˌriːˈwaɪə", "pos": "v.", "en": "to replace the wires in a piece of electrical equipment", "zh": "重新布线"},
+                {"head": "second-hand", "pos": "adj.", "en": "previously owned by someone else", "zh": "二手的"},
+                {"head": "visitor", "ipa": "ˈvɪzɪtə", "pos": "n.", "en": "a person who visits a place or a person", "zh": "访客；来客"},
+                {"head": "wobbly", "level": "*", "ipa": "ˈwɒb(ə)li", "pos": "adj.", "en": "not steady; shaking slightly", "zh": "摇晃的"},
+                {"head": "workshop", "ipa": "ˈwɜːkʃɒp", "pos": "n.", "en": "a room or building where things are made or repaired", "zh": "车间；工作间"},
+                {"head": "zip", "ipa": "zɪp", "pos": "n.", "en": "a fastener made of two rows of metal or plastic teeth", "zh": "拉链"}
+              ]
+            },
+            {
+              "name": "Phrases",
+              "entries": [
+                {"head": "hand over", "en": "to give something to somebody else", "zh": "交给；移交"},
+                {"head": "pass on", "en": "to give something to other people", "zh": "传递；转交"}
+              ]
+            },
+            {
+              "name": "Proper Names",
+              "entries": [
+                {"head": "Hana Okabe", "en": "the owner of the night repair shop in this sample text", "zh": "冈部花（示例人物）"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "U2": {
+      "seed": 23,
+      "photos": "photos-unit2",
+      "pages": [
+        {
+          "page": 21,
+          "kind": "passage",
+          "unit": "U2",
+          "passageLabel": "Passage A",
+          "title": "A Library That Lends Tools",
+          "blocks": [
+            {
+              "para": 1,
+              "text": "The tool library on Maple Street lends drills, saws and sewing machines the way a book library lends novels. Members pay a small yearly fee and can borrow up to five items for a week."
+            },
+            {
+              "para": 2,
+              "text": "Volunteers run the counter and teach newcomers how to use each tool safely. Since the library opened, the neighbourhood has shared more than four thousand items, and the average household has bought fewer appliances."
+            }
+          ]
+        },
+        {
+          "page": 22,
+          "kind": "words",
+          "unit": "U2",
+          "partLabel": "One",
+          "sections": [
+            {
+              "name": "Words",
+              "entries": [
+                {"head": "appliance", "ipa": "əˈplaɪəns", "pos": "n.", "en": "a piece of equipment designed to perform a particular task", "zh": "家用电器；器具"},
+                {"head": "borrow", "ipa": "ˈbɒrəʊ", "pos": "v.", "en": "to take and use something and return it later", "zh": "借；借用"},
+                {"head": "drill", "ipa": "drɪl", "pos": "n.", "en": "a tool with a rotating tip that makes holes", "zh": "钻头；电钻"},
+                {"head": "fee", "ipa": "fiː", "pos": "n.", "en": "an amount of money paid for a service", "zh": "费用"},
+                {"head": "household", "ipa": "ˈhaʊshəʊld", "pos": "n.", "en": "a house and the people who live in it", "zh": "家庭；住户"},
+                {"head": "saw", "ipa": "sɔː", "pos": "n.", "en": "a tool with a toothed blade for cutting wood or metal", "zh": "锯"},
+                {"head": "volunteer", "ipa": "ˌvɒlənˈtɪə", "pos": "n.", "en": "a person who does something without being paid", "zh": "志愿者"},
+                {"head": "yearly", "ipa": "ˈjɪəli", "pos": "adj.", "en": "happening once a year", "zh": "每年的"}
+              ]
+            },
+            {
+              "name": "Phrases",
+              "entries": [
+                {"head": "up to", "en": "as many as", "zh": "不超过；多达"}
+              ]
+            },
+            {
+              "name": "Proper Names",
+              "entries": [
+                {"head": "Maple Street", "en": "the street where the tool library in this sample text stands", "zh": "枫树街（示例地点）"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

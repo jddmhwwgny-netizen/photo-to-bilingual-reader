@@ -1,0 +1,7 @@
+# Optional: word meanings the textbook word list does not cover.
+# One entry per line:  lemma|pos|meaning[|pid=本句义][|pid=…]
+# pid is the paragraph id used in passages.json (for example a3), so the same
+# word can carry a sentence-specific meaning. Lines starting with # are ignored.
+#
+# workshop|n.|车间；工作间
+# charge|v.|收费|a2=本句义（可选）

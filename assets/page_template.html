@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<style>
+{{PAGE_CSS}}
+{{ENGINE_CSS}}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <p class="kicker">{{KICKER}}</p>
+    <h1>{{H1}}</h1>
+    <p class="lead">{{LEAD}}</p>
+    <nav class="jump" aria-label="篇章导航">
+{{NAV}}
+    </nav>
+    <p class="count">{{COUNT}}</p>
+{{SEARCH_PANEL}}
+  </div>
+</header>
+
+<main>
+{{PASSAGES}}
+</main>
+
+<footer class="site-foot">
+{{FOOTER}}
+</footer>
+
+<script>window.LXDATA={{DATA}};</script>
+<script>
+{{ENGINE_JS}}
+</script>
+</body>
+</html>

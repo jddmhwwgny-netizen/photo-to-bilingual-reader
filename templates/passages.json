@@ -1,0 +1,24 @@
+{
+  "unit": "U1",
+  "label": "U1",
+  "unitTitle": "U1 课文逐段对照",
+  "file": "U1-reader.html",
+  "passages": [
+    {
+      "id": "A",
+      "label": "Passage A",
+      "title": "",
+      "titleZh": "",
+      "pages": [],
+      "notes": [],
+      "paras": [
+        {
+          "n": 1,
+          "page": 0,
+          "en": "",
+          "zh": ""
+        }
+      ]
+    }
+  ]
+}

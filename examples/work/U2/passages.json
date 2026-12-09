@@ -1,0 +1,27 @@
+{
+  "unit": "U2",
+  "label": "U2",
+  "passages": [
+    {
+      "id": "A",
+      "label": "Passage A",
+      "title": "A Library That Lends Tools",
+      "titleZh": "出借工具的图书馆",
+      "pages": [21],
+      "paras": [
+        {
+          "n": 1,
+          "page": 21,
+          "en": "The tool library on Maple Street lends drills, saws and sewing machines the way a book library lends novels. Members pay a small yearly fee and can borrow up to five items for a week.",
+          "zh": "枫树街上的工具图书馆出借电钻、锯子和缝纫机，就像普通图书馆出借小说一样。会员每年缴纳少量费用，一次最多可以借五件物品，借期一周。"
+        },
+        {
+          "n": 2,
+          "page": 21,
+          "en": "Volunteers run the counter and teach newcomers how to use each tool safely. Since the library opened, the neighbourhood has shared more than four thousand items, and the average household has bought fewer appliances.",
+          "zh": "志愿者负责柜台，并教新来的人如何安全地使用每件工具。自图书馆开馆以来，这个街区已经共享了四千多件物品，普通家庭新买的电器也变少了。"
+        }
+      ]
+    }
+  ]
+}

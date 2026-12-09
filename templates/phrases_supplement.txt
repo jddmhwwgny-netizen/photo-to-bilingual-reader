@@ -1,0 +1,8 @@
+# Optional: phrases that are not in the textbook word list but appear in the text.
+# Five tab-separated fields per line; lines starting with # are ignored.
+#   display<TAB>pos<TAB>meaning<TAB>pid=本句义|pid=…<TAB>regex
+# The regex is matched against the lower-cased words of a paragraph joined by
+# single spaces, so write it as a word sequence.
+#
+# hand over<TAB>短语<TAB>交给；移交<TAB><TAB>hands?\s+over
+# pass on<TAB>短语<TAB>传递；转交<TAB>a2=把学到的东西传下去<TAB>pass(?:es|ed)?\s+on

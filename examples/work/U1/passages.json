@@ -1,0 +1,35 @@
+{
+  "unit": "U1",
+  "label": "U1",
+  "passages": [
+    {
+      "id": "A",
+      "label": "Passage A",
+      "title": "The Night Repair Shop",
+      "titleZh": "夜间修理铺",
+      "pages": [11, 12],
+      "notes": ["缺页：p.13 未拍摄，其后的段落待补拍"],
+      "paras": [
+        {
+          "n": 1,
+          "page": 11,
+          "en": "Every Thursday after the last bus leaves, a small workshop behind the station lights up. Hana Okabe, a former bicycle mechanic, unlocks the door for anyone who brings something broken: a wobbly chair, a second-hand radio that no longer plays, a jacket with a missing zip.",
+          "zh": "每周四末班车开走之后，车站后面的一间小作坊就会亮起灯来。冈部花曾是一名自行车机修工，她为任何带着坏东西来的人开门：一把摇晃的椅子、一台不再出声的二手收音机、一件掉了拉链的夹克。"
+        },
+        {
+          "n": 2,
+          "page": 11,
+          "join": "11–12",
+          "en": "Okabe never charges for the work. She asks only that visitors stay for an hour and pass on what they learn. Last winter a retired nurse taught two students how to rewire a lamp, and the students then fixed every lamp in their dormitory. The queue outside the workshop now stretches past the ticket gate, and regulars say the wait is the best part of the evening.",
+          "zh": "冈部花从不为修理收费。她只要求来访者待上一个小时，并把学到的东西传递下去。去年冬天，一位退休护士教两名学生如何给台灯重新布线，随后这两名学生修好了宿舍里的每一盏灯。如今作坊外的队伍一直排到检票口，常客们说，等待是整个晚上最好的部分。"
+        },
+        {
+          "n": 3,
+          "page": 12,
+          "en": "Researchers who study repair culture say the model works because it hands over responsibility to the visitor. Each visitor leaves with a working object and a short list of neighbours who can help next time.",
+          "zh": "研究修理文化的学者说，这种模式之所以有效，是因为它把责任交到了来访者手上。每位来访者离开时，都带走一件修好的物品，以及一份下次可以求助的邻居名单。"
+        }
+      ]
+    }
+  ]
+}
